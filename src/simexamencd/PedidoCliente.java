@@ -9,6 +9,7 @@ package simexamencd;
  * @author israelpl
  */
 public class PedidoCliente {
+    // Clase para gestionar los pedidos de los clientes y calcular sus importes
     public static final double IVA = 0.21;
     private String cliente;
     private double importeBase;
